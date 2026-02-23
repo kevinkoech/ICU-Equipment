@@ -1,10 +1,10 @@
-# Active Context: Next.js Starter Template
+# Active Context: ICU Monitoring Dashboard
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**Template Status**: ✅ ICU Dashboard Implemented
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+The project has been transformed into an ICU (Intensive Care Unit) Monitoring Dashboard with real-time patient monitoring capabilities.
 
 ## Recently Completed
 
@@ -14,74 +14,58 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] ESLint configuration
 - [x] Memory bank documentation
 - [x] Recipe system for common features
+- [x] ICU Dashboard implementation
+- [x] Patient monitoring cards with vital signs
+- [x] Real-time vital signs simulation
+- [x] Status filtering (all/critical/stable/recovering)
+- [x] Healthcare-appropriate dark theme styling
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
-| `src/app/page.tsx` | Home page | ✅ Ready |
+| `src/app/page.tsx` | ICU Dashboard home page | ✅ Complete |
 | `src/app/layout.tsx` | Root layout | ✅ Ready |
 | `src/app/globals.css` | Global styles | ✅ Ready |
 | `.kilocode/` | AI context & recipes | ✅ Ready |
 
+## Features Implemented
+
+### ICU Dashboard
+- **Header**: Hospital icon, title, live clock, and status indicator
+- **Stats Summary**: Total patients, critical, stable, and recovering counts
+- **Filter Tabs**: Filter patients by status (all/critical/stable/recovering)
+- **Patient Cards**: Individual patient monitoring with:
+  - Patient name, room, age
+  - Status badge (critical/stable/recovering)
+  - Diagnosis display
+  - Vital signs grid:
+    - Heart Rate (bpm) - warning if >100 or <60
+    - Blood Pressure (mmHg) - warning if >140/90
+    - O₂ Saturation (%) - warning if <90%
+    - Temperature (°C) - warning if >38°C
+  - Admission date
+- **Real-time Simulation**: Vitals fluctuate every 3 seconds
+- **Responsive Design**: Works on mobile, tablet, and desktop
+
+### Color Coding
+- **Critical**: Red tones (bg-red-500/10, border-red-500/30)
+- **Stable**: Yellow tones (bg-yellow-500/10, border-yellow-500/30)
+- **Recovering**: Green tones (bg-green-500/10, border-green-500/30)
+
 ## Current Focus
 
-The template is ready. Next steps depend on user requirements:
-
-1. What type of application to build
-2. What features are needed
-3. Design/branding preferences
-
-## Quick Start Guide
-
-### To add a new page:
-
-Create a file at `src/app/[route]/page.tsx`:
-```tsx
-export default function NewPage() {
-  return <div>New page content</div>;
-}
-```
-
-### To add components:
-
-Create `src/components/` directory and add components:
-```tsx
-// src/components/ui/Button.tsx
-export function Button({ children }: { children: React.ReactNode }) {
-  return <button className="px-4 py-2 bg-blue-600 text-white rounded">{children}</button>;
-}
-```
-
-### To add a database:
-
-Follow `.kilocode/recipes/add-database.md`
-
-### To add API routes:
-
-Create `src/app/api/[route]/route.ts`:
-```tsx
-import { NextResponse } from "next/server";
-
-export async function GET() {
-  return NextResponse.json({ message: "Hello" });
-}
-```
-
-## Available Recipes
-
-| Recipe | File | Use Case |
-|--------|------|----------|
-| Add Database | `.kilocode/recipes/add-database.md` | Data persistence with Drizzle + SQLite |
-
-## Pending Improvements
-
-- [ ] Add more recipes (auth, email, etc.)
-- [ ] Add example components
-- [ ] Add testing setup recipe
+The ICU Dashboard is complete and functional. Potential enhancements:
+- [ ] Add patient detail modal/page
+- [ ] Add historical vital signs charts
+- [ ] Add alert/notifications system
+- [ ] Add search functionality
+- [ ] Connect to real backend API
+- [ ] Add authentication
 
 ## Session History
 
 | Date | Changes |
 |------|---------|
+| 2024-02-23 | Implemented ICU Monitoring Dashboard with patient cards, vital signs, and real-time simulation |
 | Initial | Template created with base setup |
